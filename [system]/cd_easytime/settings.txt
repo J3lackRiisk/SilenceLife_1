@@ -1,0 +1,1 @@
+{"mins":0,"hours":18,"tsunami":false,"dynamic":true,"instantweather":true,"instanttime":true,"blackout":false,"freeze":true,"weather":"OVERCAST"}

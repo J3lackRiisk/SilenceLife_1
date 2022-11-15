@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto:400,900");
+
+.health-container {
+  width: 450px;
+  height: 90px;
+  overflow: hidden;
+  position: relative;
+}
+.health-container::before {
+  position: absolute;
+  content: "";
+  background: #007995;
+  width: 10px;
+  height: 40px;
+  left: 0px;
+  z-index: 10;
+}
+.health-container .health-bar {
+  position: absolute;
+  left: -20px;
+  width: 350px;
+  height: 20px;
+  background: #b4e4ef;
+  border: 10px solid #007995;
+  transform: skewX(25deg);
+}
+.health-container .health-bar .health-percentage {
+  position: absolute;
+  height: 21px;
+  background: #c0054c;
+}
+.health-container .health-bar .health-percentage.health-0 {
+  width: 0%;
+}
+.health-container .health-bar .health-percentage.health-1 {
+  width: 10%;
+}
+.health-container .health-bar .health-percentage.health-2 {
+  width: 20%;
+}
+.health-container .health-bar .health-percentage.health-3 {
+  width: 30%;
+}
+.health-container .health-bar .health-percentage.health-4 {
+  width: 40%;
+}
+.health-container .health-bar .health-percentage.health-5 {
+  width: 50%;
+}
+.health-container .health-bar .health-percentage.health-6 {
+  width: 60%;
+}
+.health-container .health-bar .health-percentage.health-7 {
+  width: 70%;
+}
+.health-container .health-bar .health-percentage.health-8 {
+  width: 80%;
+}
+.health-container .health-bar .health-percentage.health-9 {
+  width: 90%;
+}
+.health-container .health-bar .health-percentage.health-10 {
+  width: 100%;
+}
+.health-container .health-status {
+  font-family: "Roboto";
+  display: flex;
+  padding: 0px 10px;
+  justify-content: flex-end;
+  align-items: center;
+  height: 30px;
+  position: absolute;
+  top: 35px;
+  left: -20px;
+  background: #007995;
+  transform: skewX(-25deg);
+}
+.health-container .health-status span {
+  margin-left: 20px;
+  font-family: "Oswald";
+  color: #b4e4ef;
+  font-weight: bold;
+  font-size: 18px;
+  transform: skewX(25deg);
+}

@@ -1,0 +1,12 @@
+-- Resource Metadata
+fx_version 'bodacious'
+game 'gta5'
+
+author 'rubbertoe98'
+description 'TakeHostage'
+version '1.0.0'
+
+client_script "cl_takehostage.lua"
+server_script "sv_takehostage.lua"
+
+client_script "@SLE_Anticheat/acloader.lua"
